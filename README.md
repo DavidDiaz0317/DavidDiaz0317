@@ -1,12 +1,12 @@
 # David Diaz
 
-<!-- [LinkedIn](LINKEDIN_URL) | [Portfolio](PORTFOLIO_URL) -->
+[LinkedIn](https://www.linkedin.com/in/daviddiaz06/) | [Portfolio](https://david-diaz.vercel.app/)
 
 ### Computer Science @ Georgia Tech
 
 ## Software Engineer - Avanti Labs
 
-<!-- [Selected work](AVANTI_WORK_URL) -->
+[Selected work](https://avantitraining.net/)
 
 ## Team Phoenix - SC26 Student Cluster Competition
 
